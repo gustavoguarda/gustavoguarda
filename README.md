@@ -1,39 +1,27 @@
-# Hi, I'm Gustavo Guarda 👋
+<div align="center">
 
-**Senior Full-Stack Developer & Tech Lead** based in Brasília, Brazil (GMT-3), with 15+ years building and modernizing web platforms at scale.
+### 👋 Hey, I'm Gustavo
 
-I like taking messy, legacy systems and turning them into reliable products that are easy to ship, from payments and APIs to frontend and DevOps.
+Full-stack developer and tech lead who loves taking messy, legacy systems
+and turning them into reliable products, from payments and APIs to the frontend.
+15+ years in, I still get a kick out of shipping something that just works.
 
-- 🔭 Currently Tech Lead at **Gran Cursos**, one of Brazil's largest exam-prep platforms (millions of students)
-- 🌱 Working across **Laravel/PHP, Node.js, Python, React, TypeScript and Vue**
-- 💳 Payments nerd: **Stripe Connect** + Brazilian **Pix** split payments
-- ☁️ Comfortable end-to-end: **AWS, Docker, CI/CD, Supabase, PostgreSQL/MySQL**
-- 🤖 Built production features on top of **LLMs** (GPT-4o-mini expert-matching engine)
-- 🌎 Open to remote roles with international teams
+#### 🧰 Tech I reach for
 
-### 🛠️ Tech I work with
+[![My Skills](https://skillicons.dev/icons?i=ts,js,php,py,react,nextjs,vue,tailwind,nodejs,nestjs,laravel,fastapi,postgres,mysql,redis,docker,aws&perline=9)](https://skillicons.dev)
 
-**Languages:** TypeScript / JavaScript, PHP, Python, SQL, Go
-**Frontend:** React, Next.js, Vue.js, Tailwind CSS
-**Backend:** Laravel, Node.js (NestJS), FastAPI, REST APIs
-**Data:** PostgreSQL, MySQL, MongoDB, Redis, Supabase, DynamoDB
-**Cloud & DevOps:** AWS (S3, Lambda), Docker, Coolify, GitHub Actions, CI/CD
+#### 💡 What I'm into
 
-### 🚀 A few things I've built
+Payment systems (Stripe Connect + Brazilian Pix), modernizing legacy monoliths
+into clean architectures, and shipping real features on top of LLMs.
+Currently leading engineering at Gran Cursos, one of Brazil's largest exam-prep
+platforms (millions of students).
 
-- **LIFLEG** – Cross-border marketplace (Brazil/Germany). Rebuilt payments with Stripe Connect + Pix, migrated a legacy jQuery frontend to React + TypeScript, and shipped the whole stack on Docker/Coolify.
-- **Gran Cursos** – Led the move from a Zend monolith toward microservices (Node.js/NestJS, MongoDB), plus AWS media delivery and engagement analytics on Lambda + DynamoDB.
-- **TradeQuant** – Real-time dashboard in React, TypeScript and Supabase.
+#### 📫 Reach me
 
-### 📫 Let's connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gustavofguarda)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gustavoguarda@gmail.com)
 
-- LinkedIn: [linkedin.com/in/gustavofguarda](https://www.linkedin.com/in/gustavofguarda)
-- Email: gustavoguarda@gmail.com
+Thanks for stopping by 🚀
 
-<!--
-Tip: to make this show on your profile, create a public repo named exactly
-"gustavoguarda" and put this file as README.md at its root.
--->
-
-
-<!-- profile readme refresh -->
+</div>
